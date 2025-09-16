@@ -1,0 +1,22 @@
+# Carpetas internas de Terraform
+.terraform/
+
+# Archivos de estado (¡no subir nunca!)
+terraform.tfstate
+terraform.tfstate.*
+
+# Archivos de planes
+*.tfplan
+
+# Archivos de backup
+*.backup
+
+# Archivos de variables sensibles
+*.tfvars
+*.tfvars.json
+
+# Archivos de override
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
